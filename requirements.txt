@@ -1,0 +1,4 @@
+qrcode
+pillow
+javaobj-py3
+cryptography
